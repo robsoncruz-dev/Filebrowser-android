@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Sample backup rules. See the XML syntax documentation for details:
+   https://developer.android.com/guide/topics/data/autobackup#XMLSyntax
+-->
+<full-backup-content>
+    <!-- Exclude database and shared preferences from backup -->
+    <exclude domain="database" path="."/>
+    <exclude domain="sharedpref" path="."/>
+</full-backup-content>

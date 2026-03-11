@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Filebrowser</string>
+    <string name="search_hint">Buscar PDF...</string>
+    <string name="no_results">Nenhum PDF encontrado</string>
+</resources>
